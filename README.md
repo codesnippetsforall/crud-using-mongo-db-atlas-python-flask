@@ -96,10 +96,10 @@ This will create `users.json` in the project directory.
    - Perform operations such as creating, retrieving, updating, and deleting users using the endpoints provided in the collection.
 
 2. **Visual Aids**
-   - Refer to the images in the `assets` folder for guidance on connecting to the database and using Postman:
-     - `connect_db_using_mongo_db_compass_to_view_collection_documents.jpg`: Shows how to connect to the database using MongoDB Compass.
-     - `connect_records_via_postman_collection_endpoints.jpg`: Demonstrates how to use Postman to connect records via collection endpoints.
-     - `free_mongo_db_cluster.jpg`: Illustrates the setup of a free MongoDB cluster.
+   - Refer to the images below for guidance on connecting to the database and using Postman:
+     - ![Connect DB using MongoDB Compass](assets/connect_db_using_mongo_db_compass_to_view_collection_documents.jpg)
+     - ![Connect Records via Postman Collection Endpoints](assets/connect_records_via_postman_collection_endpoints.jpg)
+     - ![Free MongoDB Cluster](assets/free_mongo_db_cluster.jpg)
 
 ## License
 
