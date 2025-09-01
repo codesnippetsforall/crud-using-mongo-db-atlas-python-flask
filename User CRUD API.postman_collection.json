@@ -1,0 +1,162 @@
+{
+	"info": {
+		"_postman_id": "9057dd84-118a-4709-8b4e-1b8673e6ed32",
+		"name": "User CRUD API",
+		"description": "Complete CRUD operations for Student database using Astra DB",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46279518",
+		"_collection_link": "https://manokaran-8188837.postman.co/workspace/Manokaran's-Workspace~4dcb9003-bb54-4ac7-861c-8c1d5bd44ee9/collection/46279518-9057dd84-118a-4709-8b4e-1b8673e6ed32?action=share&source=collection_link&creator=46279518"
+	},
+	"item": [
+		{
+			"name": "1. Get All Users",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:2345/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2345",
+					"path": [
+						"users"
+					]
+				},
+				"description": "Retrieve all students from the database"
+			},
+			"response": []
+		},
+		{
+			"name": "2. Create Single User",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"mano@gmail.com\",\n    \"name\": \"Mano Stark\",\n    \"password\": \"$2b$12$19h3KjeTg3/sPNFHztdb6eGWKrCxIwlVXVSh9POSi5PS9kSlguZEq\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:2345/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2345",
+					"path": [
+						"users"
+					]
+				},
+				"description": "Create a new student record"
+			},
+			"response": []
+		},
+		{
+			"name": "3. Get User by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:2345/users/{{user_id}}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2345",
+					"path": [
+						"users",
+						"{{user_id}}"
+					]
+				},
+				"description": "Get a specific student by their ID (replace {{student_id}} with actual ID)"
+			},
+			"response": []
+		},
+		{
+			"name": "4. Update User",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"mano@gmail.com\",\n    \"name\": \"Mano Karan\",\n    \"password\": \"12345\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:2345/users/{{user_id}}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2345",
+					"path": [
+						"users",
+						"{{user_id}}"
+					]
+				},
+				"description": "Update a student record (replace {{student_id}} with actual ID)"
+			},
+			"response": []
+		},
+		{
+			"name": "8. Delete User",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:2345/users/{{user_id}}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2345",
+					"path": [
+						"users",
+						"{{user_id}}"
+					]
+				},
+				"description": "Delete a student record (replace {{student_id}} with actual ID)"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "user_id",
+			"value": "59b99dbacfa9a34dcd7885c1",
+			"description": "Student ID for operations that require it"
+		}
+	]
+}
